@@ -20,3 +20,14 @@ http://localhost:5173/
 ```bash
 npm run build
 ```
+
+## Railway
+
+Railway should use:
+
+```bash
+npm run build
+npm run start
+```
+
+The start script binds Vite preview to Railway's `$PORT`.
