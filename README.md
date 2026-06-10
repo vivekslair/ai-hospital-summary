@@ -31,3 +31,4 @@ npm run start
 ```
 
 The start script binds Vite preview to Railway's `$PORT`.
+The production start script serves the built `dist/` folder with a small Node server and listens on Railway's `$PORT`.
